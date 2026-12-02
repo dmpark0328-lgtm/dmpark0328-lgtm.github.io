@@ -1,6 +1,8 @@
 # 박동민 포트폴리오
 
-설치나 빌드 과정이 없는 정적 사이트입니다. 폴더를 그대로 GitHub에 올리면 GitHub Pages로 열 수 있습니다.
+사이트 주소: https://dmpark0328-lgtm.github.io/
+
+데이터를 읽고, 구조를 설계하고, AI로 직접 구현한 작업을 정리한 포트폴리오입니다. 설치나 빌드 과정이 없는 정적 사이트이며 GitHub Pages로 열립니다.
 
 ## 구성
 
@@ -15,19 +17,15 @@
 | `work.html` | 전체 작업, 발전 과정, 사용 도구 |
 | `assets/css/style.css` | 공통 스타일 (색, 글꼴, 배치) |
 | `assets/fonts/` | Cafe24 당당해, Cafe24 써라운드, Pretendard |
-| `assets/img/` | 화면 캡처 (모자이크 처리본만 넣습니다) |
+| `assets/img/` | 화면 캡처 |
 
-## GitHub Pages로 올리기
+## 내용을 고칠 때
 
-1. GitHub에서 새 저장소를 만듭니다. 공개(Public)로 설정합니다.
-2. 저장소 화면의 "uploading an existing file"을 눌러, 이 폴더 **안의** 파일과 폴더를 모두 끌어다 놓고 Commit 합니다.
-3. Settings → Pages → Source를 "Deploy from a branch", Branch를 `main` / `(root)`로 두고 Save 합니다.
-4. 1~2분 뒤 `https://<계정이름>.github.io/<저장소이름>/` 에서 열립니다.
+1. 고칠 파일을 이 저장소에서 열고 연필 아이콘(Edit)을 눌러 수정한 뒤 Commit 합니다.
+2. 파일을 새로 올릴 때는 해당 폴더에서 Add file → Upload files를 씁니다. 같은 이름의 파일은 새 파일로 바뀝니다.
+3. 1~2분 뒤 사이트에 반영됩니다.
 
-## 올리기 전에 확인할 것
-
-- `assets/img/`의 화면 캡처에 매출, 초진, 광고비, 지점명, 사람 이름이 읽히는 곳이 없는지 직접 확대해 봅니다.
-- 원본 캡처는 이 폴더에 넣지 않습니다. 저장소에 한 번 올라간 파일은 지워도 기록에 남습니다.
+화면 캡처는 수치를 가린 사본만 올립니다. 저장소에 한 번 올라간 파일은 지워도 기록에 남습니다.
 
 ## 글꼴
 
