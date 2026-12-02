@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지점 칼럼 무인 파이프라인 — 박동민</title>
+<meta name="description" content="21개 지점 홈페이지의 칼럼을 기획부터 발행까지 AI 작업 4개가 이어 달리며 올리는 구조를 설계하고 운영한 사례입니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111312'/%3E%3Ccircle cx='22' cy='10' r='4' fill='%23ff8a3d'/%3E%3Crect x='8' y='18' width='16' height='5' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="sr-only" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">박동민</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="../index.html#wonil">원일홀딩스</a>
+      <a href="../index.html#ai" aria-current="true">AI 자동화</a>
+      <a href="../index.html#career">경력</a>
+      <a href="../index.html#archive">아카이브</a>
+      <a class="btn" href="mailto:dmpark0328@naver.com">이메일 보내기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="case-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치">
+      <a href="../index.html">홈</a><span aria-hidden="true">/</span>
+      <a href="../index.html#ai">AI 자동화</a><span aria-hidden="true">/</span>
+      <span aria-current="page">지점 칼럼 무인 파이프라인</span>
+    </nav>
+    <span class="case-no">CASE 02</span>
+    <h1>지점 칼럼<br>무인 파이프라인</h1>
+    <p class="lede">21개 지점 홈페이지의 지역·질환 칼럼을, 기획부터 발행까지 AI 작업 4개가 이어 달리며 올립니다.</p>
+    <dl class="meta">
+      <div class="is-wide"><dt>역할</dt><dd>업무 설계 · 지시문 작성 · 검수 · 운영</dd></div>
+      <div><dt>도구</dt><dd>Claude 정기 작업, Google Sheets·Docs</dd></div>
+      <div><dt>시기</dt><dd>2026.09 대화형 → 2026.10 완전 자동</dd></div>
+      <div><dt>대상</dt><dd>지점 홈페이지 21곳</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--tight" style="padding-top:24px">
+  <div class="wrap split">
+    <h2 class="sub-title">문제</h2>
+    <div>
+      <p class="big">지점 홈페이지 21곳에 지역과 질환을 묶은 칼럼을 꾸준히 올려야 했습니다.</p>
+      <p>원고, 이미지, 등록을 사람이 하면 지점 수만큼 일이 불어납니다. 처음에는 대화로 한 편씩 쓰고 등록했습니다. 한 지점에서 33편을 올린 뒤 다른 지점으로 넓히다가 한계에 닿았습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt section--tight">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">시트 하나가 지휘판입니다</h2>
+      <p>역할이 다른 작업 4개 · 평일 하루 10회 실행</p>
+    </div>
+    <div class="flow">
+      <div class="flow-hub">
+        <strong>운영 일정 시트</strong>
+        <span>작업 4개가 이 시트의 상태값을 읽고, 자기 일을 마치면 상태를 바꿔 다음 작업에 넘깁니다.</span>
+      </div>
+      <ol class="flow-steps is-chain">
+        <li class="flow-step">
+          <h3>초안 생성</h3>
+          <div class="when">평일 06:49 · 12:49 · 18:49</div>
+          <p>원고 마감일이 된 행을 찾아 4,500~6,000자 칼럼 초안을 구글 문서로 만듭니다. 참고문헌과 이미지 설계까지 넣고 상태를 '초안 준비'로 바꿉니다. 한 번에 최대 8편.</p>
+        </li>
+        <li class="flow-step">
+          <h3>썸네일 제작</h3>
+          <div class="when">평일 07:23 · 19:23</div>
+          <p>칼럼마다 고유한 썸네일을 만듭니다. 글자가 잘리거나 크롭이 어긋나면 다시 만든 뒤 드라이브에 올립니다.</p>
+        </li>
+        <li class="flow-step">
+          <h3>자동 발행</h3>
+          <div class="when">평일 10:17 · 12:17 · 14:17 · 15:17</div>
+          <p>'초안 준비' 원고를 CMS에 발행합니다. 발행 뒤에는 실제 페이지를 열어 이미지 7장이 모두 뜨는지 확인합니다.</p>
+        </li>
+        <li class="flow-step">
+          <h3>썸네일 적용</h3>
+          <div class="when">평일 16:23</div>
+          <p>발행된 칼럼의 대표 이미지를 새 썸네일로 바꿉니다. 되돌릴 수 있게 기존 값을 기록해 둡니다.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap split">
+    <h2 class="sub-title">판단</h2>
+    <div>
+      <p class="big">자동으로 올린다고 아무렇게나 올리지 않습니다.</p>
+      <ul class="checks" style="margin-top:20px">
+        <li><strong>나눠서 올립니다.</strong> 하루 발행량을 4회차로 나누고 주말과 공휴일은 뺍니다. 플랫폼 정책에 맞춘 발행 속도 관리입니다.</li>
+        <li><strong>겹치지 않게 씁니다.</strong> 지점마다 글의 각도를 다르게 잡고, 같은 제목과 주소가 있는지 발행 전에 확인합니다.</li>
+        <li><strong>의료광고 기준을 지시문에 넣었습니다.</strong> 효과를 보장하는 표현은 쓰지 않습니다. 치료 전후 사진에는 촬영일과 개인차 문구를 붙이고, 환자 정보는 적지 않습니다.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt section--tight">
+  <div class="wrap split">
+    <h2 class="sub-title">결과</h2>
+    <div>
+      <p class="big">사람이 하는 일은 세 가지로 줄었습니다.</p>
+      <ul class="checks" style="margin-top:20px">
+        <li><strong>관리자 로그인 유지</strong></li>
+        <li><strong>시트에서 주제와 일정 관리</strong></li>
+        <li><strong>결과 알림 확인</strong></li>
+      </ul>
+      <!-- 누적 발행 편수를 확인하면 여기에 숫자로 넣습니다 -->
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="case-foot dark">
+  <div class="wrap">
+    <a class="next-case" href="dashboard.html">
+      <span><small>다음 사례 · CASE 03</small><strong>자동화 현황판</strong></span>
+      <em>보러 가기 →</em>
+    </a>
+    <div class="foot">
+      <span>박동민 · 마케팅팀장</span>
+      <a href="mailto:dmpark0328@naver.com">dmpark0328@naver.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
