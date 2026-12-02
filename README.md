@@ -14,6 +14,8 @@
 | `cases/dashboard.html` | CASE 03 자동화 현황판 |
 | `cases/keyword-monitoring.html` | CASE 04 키워드 모니터링 서버 |
 | `cases/meta-landing.html` | CASE 05 메타 광고 랜딩 9종 |
+| `cases/web-seo.html` | CASE 06 홈페이지와 연구소 검색 최적화 (SEO · AEO · GEO) |
+| `automation.html` | 자동화 운영 체계 (구축 → 구분 설계 → 모니터링, Claude 11개 · GPT 18개) |
 | `work.html` | 전체 작업, 발전 과정, 사용 도구 |
 | `assets/css/style.css` | 공통 스타일 (색, 글꼴, 배치) |
 | `assets/fonts/` | Cafe24 당당해, Cafe24 써라운드, Pretendard |
