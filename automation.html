@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>자동화 운영 체계 — 박동민</title>
-<meta name="description" content="반복 업무를 예약 작업으로 만들고, 성과가 나도록 작업을 나누고, 오류까지 자동으로 확인하는 세 단계. Claude 11개, GPT 18개 작업을 정리했습니다.">
+<meta name="description" content="반복 업무를 예약 작업으로 만들고, 성과가 나도록 작업을 나누고, 오류까지 자동으로 확인하는 세 단계. Claude 11개, GPT 16개 작업을 정리했습니다.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111312'/%3E%3Ccircle cx='22' cy='10' r='4' fill='%23ff8a3d'/%3E%3Crect x='8' y='18' width='16' height='5' rx='1' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -13,15 +13,16 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html">박동민</a>
+    <a class="brand" href="index.html"><span class="brand-role">브랜딩 마케터</span> 박동민</a>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
     </button>
     <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="index.html#brand">브랜딩</a>
       <a href="index.html#wonil">원일홀딩스</a>
       <a href="index.html#ai" aria-current="true">AI 자동화</a>
       <a href="index.html#career">경력</a>
-      <a href="index.html#archive">아카이브</a>
+      <a href="index.html#path">성장 과정</a>
     </nav>
   </div>
 </header>
@@ -37,12 +38,12 @@
     </nav>
     <span class="case-no">AUTOMATION SYSTEM</span>
     <h1>자동화 운영 체계</h1>
-    <p class="lede">반복 업무를 예약 작업으로 만들고, 성과가 나도록 작업을 나누고, 오류까지 자동으로 확인합니다. Claude와 GPT 두 도구에 작업 29개를 나눠 맡겼습니다.</p>
+    <p class="lede">반복 업무를 예약 작업으로 만들고, 성과가 나도록 작업을 나누고, 오류까지 자동으로 확인합니다. Claude와 GPT 두 도구에 작업 27개를 나눠 맡겼습니다.</p>
 
     <div class="facts">
-      <div class="fact"><b class="num">29<small>개</small></b><span>직접 구축한 AI 예약 작업</span></div>
+      <div class="fact"><b class="num">27<small>개</small></b><span>직접 구축한 AI 예약 작업</span></div>
       <div class="fact"><b class="num">11<small>개</small></b><span>Claude · 가동 중인 정기 작업</span></div>
-      <div class="fact"><b class="num">18<small>개</small></b><span>GPT · 2026.12.02까지 등록한 예약 작업</span></div>
+      <div class="fact"><b class="num">16<small>개</small></b><span>GPT · 2026.12.02까지 등록한 예약 작업</span></div>
       <div class="fact"><b class="num">23<small>개 지점</small></b><span>자동화 대상 네트워크</span></div>
     </div>
 
@@ -84,7 +85,7 @@
     <figure class="schedule" style="margin-top:48px">
       <figcaption>
         <strong>하루 시간표</strong>
-        <span>시각이 정해진 작업 22개 · 06:49 첫 실행 · 19:23 마지막 실행</span>
+        <span>시각이 정해진 작업 20개 · 06:49 첫 실행 · 19:23 마지막 실행</span>
       </figcaption>
 
       <div class="lane-group" aria-hidden="true">Claude<span>정기 작업 11개</span></div>
@@ -165,16 +166,10 @@
         </div>
       </div>
 
-      <div class="lane-group" aria-hidden="true">GPT<span>시각 지정 작업 11개</span></div>
+      <div class="lane-group" aria-hidden="true">GPT<span>시각 지정 작업 9개</span></div>
       <div class="lanes is-detail" aria-hidden="true">
         <div class="lane">
           <div class="lane-name"><span><small>광고 정산 · 매일</small>지점별 개별 광고비 대조<em>월별 청구 원본과 포털의 금액·항목 수 대조</em></span></div>
-          <div class="lane-track">
-            <div class="run" style="--t:21.43%"><i></i><span>09:00</span></div>
-          </div>
-        </div>
-        <div class="lane">
-          <div class="lane-name"><span><small>검색 노출 · 매일</small>안산점 신규·수정 페이지 수집 요청<em>사이트맵 변경분을 찾아 네이버에 수집 요청</em></span></div>
           <div class="lane-track">
             <div class="run" style="--t:21.43%"><i></i><span>09:00</span></div>
           </div>
@@ -189,13 +184,6 @@
           <div class="lane-name"><span><small>광고 성과 · 월초 1~3일 중 평일</small>전월 검색광고 실적 집계<em>매체·키워드·검색어별 실적을 연도별 시트에 누적</em></span></div>
           <div class="lane-track">
             <div class="run is-weekly" style="--t:28.57%"><i></i><span>월초 10:00</span></div>
-          </div>
-        </div>
-        <div class="lane">
-          <div class="lane-name"><span><small>홈페이지 문의 · 평일</small>강남역점 문의 건수 집계<em>예약 접수를 일별·월별 집계해 지점 포털에 반영</em></span></div>
-          <div class="lane-track">
-            <div class="run" style="--t:29.17%"><i></i><span>10:05</span></div>
-            <div class="run" style="--t:57.74%"><i></i><span>14:05</span></div>
           </div>
         </div>
         <div class="lane">
@@ -272,17 +260,14 @@
           <li><time>18:49</time><i></i><span>지점 칼럼 초안 생성</span></li>
           <li><time>19:23</time><i></i><span>지점 칼럼 썸네일 제작</span></li>
         </ol>
-        <h4>GPT · 시각 지정 작업 11개</h4>
+        <h4>GPT · 시각 지정 작업 9개</h4>
         <ol>
           <li><time>09:00</time><i></i><span>지점별 개별 광고비 대조 <small>매일</small></span></li>
-          <li><time>09:00</time><i></i><span>안산점 신규·수정 페이지 수집 요청 <small>매일</small></span></li>
           <li class="is-weekly"><time>10:00</time><i></i><span>지점별 검색광고 주간 비교 <small>월요일</small></span></li>
           <li class="is-weekly"><time>10:00</time><i></i><span>전월 검색광고 실적 집계 <small>월초</small></span></li>
-          <li><time>10:05</time><i></i><span>강남역점 문의 건수 집계 <small>평일</small></span></li>
           <li><time>10:05</time><i></i><span>전 지점 문의·처리 현황 집계 <small>평일</small></span></li>
           <li><time>10:30</time><i></i><span>당일 칼럼 1차 발행 <small>매일</small></span></li>
           <li><time>11:00</time><i></i><span>긴 영상에서 세로 클립 제작 <small>평일</small></span></li>
-          <li><time>14:05</time><i></i><span>강남역점 문의 건수 집계</span></li>
           <li><time>14:05</time><i></i><span>전 지점 문의·처리 현황 집계</span></li>
           <li><time>14:20</time><i></i><span>당일 미발행분 2차 처리 <small>매일</small></span></li>
           <li><time>15:00</time><i></i><span>세로 클립 부족분 보완 <small>평일</small></span></li>
@@ -330,7 +315,7 @@
       <div class="fact"><b class="num">30<small>편</small></b><span>연구소 FAQ, 평일 하루 최대 발행</span></div>
       <div class="fact"><b class="num">2<small>개</small></b><span>더 나은 방식으로 교체하고 종료한 작업</span></div>
     </div>
-    <p class="fine">Claude 작업은 2026년 12월 2일 예약 작업 목록 기준입니다. GPT 작업은 같은 날까지 등록한 생기한의원 관련 예약 작업 기준입니다.</p>
+    <p class="fine">Claude 작업은 2026년 12월 2일 예약 작업 목록 기준입니다. GPT 작업은 같은 날까지 등록한 생기한의원 관련 예약 작업 기준이며, 특정 지점 한 곳만을 위한 작업 2개는 목록과 개수에서 뺐습니다.</p>
   </div>
 </section>
 
@@ -433,11 +418,21 @@
       <em>보러 가기 →</em>
     </a>
     <div class="foot">
-      <span>박동민 · 마케팅팀장</span>
+      <span>브랜딩 마케터 박동민 · (주)원일홀딩스 마케팅팀장</span>
       <span>dmpark0328@naver.com</span>
     </div>
   </div>
 </footer>
+
+<div class="fab">
+  <a class="fab-btn fab-top" href="#top" aria-label="맨 위로 가기">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5"/></svg>
+  </a>
+  <a class="fab-btn fab-call" href="tel:01086755265" aria-label="전화 걸기 010-8675-5265">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    <span class="fab-label">010-8675-5265</span>
+  </a>
+</div>
 
 <script src="assets/js/main.js" defer></script>
 </body>
