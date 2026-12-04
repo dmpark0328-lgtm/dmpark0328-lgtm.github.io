@@ -43,7 +43,7 @@
 
     <div class="facts">
       <div class="fact"><b class="num">27<small>개</small></b><span>직접 구축한 AI 예약 작업</span></div>
-      <div class="fact"><b class="num">11<small>개</small></b><span>Claude · 가동 중인 정기 작업</span></div>
+      <div class="fact"><b class="num">11<small>개</small></b><span>Claude · 가동 중인 예약 작업</span></div>
       <div class="fact"><b class="num">16<small>개</small></b><span>GPT · 2026.12.02까지 등록한 예약 작업</span></div>
       <div class="fact"><b class="num">23<small>개 지점</small></b><span>자동화 대상 네트워크</span></div>
     </div>
@@ -89,7 +89,7 @@
         <span>시각이 정해진 작업 20개 · 06:49 첫 실행 · 19:23 마지막 실행</span>
       </figcaption>
 
-      <div class="lane-group" aria-hidden="true">Claude<span>정기 작업 11개</span></div>
+      <div class="lane-group" aria-hidden="true">Claude<span>예약 작업 11개</span></div>
       <div class="lanes is-detail" aria-hidden="true">
         <div class="lane">
           <div class="lane-name"><span><small>지점 칼럼 · 평일</small>초안 생성<em>원고 마감일이 된 행을 찾아 칼럼 초안을 문서로 작성</em></span></div>
@@ -239,7 +239,7 @@
       </div>
 
       <div class="schedule-list">
-        <h4>Claude · 정기 작업 11개</h4>
+        <h4>Claude · 예약 작업 11개</h4>
         <ol>
           <li><time>06:49</time><i></i><span>지점 칼럼 초안 생성</span></li>
           <li><time>07:23</time><i></i><span>지점 칼럼 썸네일 제작</span></li>
@@ -341,7 +341,7 @@
       <div class="rule">
         <div class="rule-where">역할</div>
         <blockquote>준비, 발행, 적용, 감시를 따로 둡니다.</blockquote>
-        <p><strong>예</strong>지점 칼럼은 초안, 썸네일, 발행, 적용 작업 4개가 시트의 상태값을 보고 이어 달립니다. 메인 칼럼은 전날 19:00에 원고와 이미지를 준비하고 10:30에 발행합니다.</p>
+        <p><strong>예</strong>지점 칼럼은 초안, 썸네일, 발행, 적용 작업 4개가 시트의 상태값을 보고 순서대로 이어받습니다. 메인 칼럼은 전날 19:00에 원고와 이미지를 준비하고 10:30에 발행합니다.</p>
       </div>
       <div class="rule">
         <div class="rule-where">주기</div>
@@ -381,9 +381,9 @@
         <p>오후 회차가 오전에 못 한 분량을 이어받습니다. 같은 행이 세 번 실패하면 보류하고, 화면 구조가 바뀌면 덮어쓰지 않고 멈춥니다.</p>
       </li>
       <li class="flow-step">
-        <h3>전체를 한 판에서</h3>
+        <h3>전체를 한 화면에서</h3>
         <div class="when">매일 08:21 자동화 현황판</div>
-        <p>정기 작업의 실행 결과와 기록 시트, 광고 접수, 네이버 클립 발행량을 읽어 상태를 판정합니다. 시트 앱스크립트처럼 Claude 밖에서 도는 자동화도 같은 판에서 봅니다.</p>
+        <p>예약 작업의 실행 결과와 기록 시트, 광고 접수, 네이버 클립 발행량을 읽어 상태를 판정합니다. 시트 앱스크립트처럼 Claude 밖에서 실행되는 자동화도 같은 화면에서 봅니다.</p>
       </li>
     </ol>
 
@@ -402,7 +402,7 @@
           <li><strong>실패를 0건으로 적지 않습니다.</strong> 못 한 것과 할 것이 없었던 것을 구분해 기록합니다.</li>
           <li><strong>로그인이 풀리면 멈추고 알립니다.</strong> 로그인과 보안 확인은 사람이 합니다.</li>
           <li><strong>건너뛴 회차는 다음 회차가 채웁니다.</strong> 접수번호를 기준으로 밀린 접수를 이어받습니다.</li>
-          <li><strong>발행 예정일이 지난 글을 찾습니다.</strong> 메인 칼럼은 10:10에 공개 글을 조회해 미발행 건과 같은 날 화자가 겹친 건을 알립니다.</li>
+          <li><strong>발행 예정일이 지난 글을 찾습니다.</strong> 메인 칼럼은 10:10에 공개 글을 조회해 미발행 건과 같은 날 작성 의료진이 겹친 건을 알립니다.</li>
           <li><strong>자동화도 교체합니다.</strong> 더 가볍고 안정적인 방식이 나오면 옮기고, 이전 작업은 종료합니다.</li>
         </ul>
       </div>
