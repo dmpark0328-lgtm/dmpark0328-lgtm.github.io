@@ -20,7 +20,7 @@
 | `assets/css/style.css` | 공통 스타일 (색, 글꼴, 배치, 움직임) |
 | `assets/js/main.js` | 메뉴, 읽는 구역 표시, 스크롤·마우스 움직임, 숫자 세기, 전화·맨 위로 버튼 |
 | `assets/fonts/` | Cafe24 당당해, Cafe24 써라운드, Pretendard |
-| `assets/img/` | 화면 캡처 |
+| `assets/img/` | 화면 캡처, 프로필 사진과 예전 작업물 사진(`photo-*.jpg`) |
 
 ## 내용을 고칠 때
 
