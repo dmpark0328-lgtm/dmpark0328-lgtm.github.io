@@ -223,7 +223,7 @@
   // ---------- 1) 화면에 들어올 때 나타나기: 처음 화면 아래에 있는 것만 숨겼다가 보여 줍니다 ----------
   var KINDS = [
     ['words', '.chapter-title, .section-title'],
-    ['pop', '.insight, .case-card, .rule, .flow-step, .flow-hub, .principle, .fact, .file, .point, .shot, .chart-card, .schedule, .jobs-panel'],
+    ['pop', '.insight, .case-card, .rule, .flow-step, .flow-hub, .principle, .fact, .file, .point, .shot, .snap, .chart-card, .schedule, .jobs-panel'],
     ['left', '.career-row, .work-row, .step, .checks li, .tools > div, .grown-item'],
     ['up', '.eyebrow, .section-head > p, .sub-title, .lede, .evo-step, .closing, .contact h2, .contact p, .status, .fine, .split .big, .split p, .menu-list li, .tag-list li, .next-case']
   ];
