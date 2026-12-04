@@ -304,6 +304,18 @@ ol, ul { padding: 0; list-style: none; }
 
 .closing { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 40px; margin-top: 56px; }
 .closing p { max-width: 760px; font-family: var(--title); font-size: clamp(20px, 2vw, 26px); line-height: 1.55; }
+.closing .btn { flex: 0 0 auto; }
+
+/* ---------- 병원 마케팅 채널 · ERP ---------- */
+.surfaces { margin-top: 56px; }
+.principle p a { font-weight: 700; text-decoration: none; white-space: nowrap; }
+.mix { margin-top: clamp(56px, 7vw, 88px); }
+.mix .tools { margin-top: 24px; }
+.tools.is-wide dt { flex-basis: 170px; }
+.two-col > .shot { flex: 1 1 420px; margin-top: 0; }
+.step h3 small { margin-left: 10px; font-family: var(--body); font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.erp-scope { margin-top: clamp(48px, 6vw, 72px); }
+.erp-scope .tag-list { margin-top: 20px; }
 
 /* ---------- 자동화 일과표 ---------- */
 .schedule { margin-top: 64px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: clamp(22px, 3vw, 40px); }
