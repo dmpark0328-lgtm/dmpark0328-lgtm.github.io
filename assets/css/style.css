@@ -316,6 +316,40 @@ ol, ul { padding: 0; list-style: none; }
 .step h3 small { margin-left: 10px; font-family: var(--body); font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
 .erp-scope { margin-top: clamp(48px, 6vw, 72px); }
 .erp-scope .tag-list { margin-top: 20px; }
+.mix .tag-list { margin-top: 20px; }
+
+/* ---------- 장과 장을 잇는 한 줄 ---------- */
+.bridge {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 6px 20px;
+  margin-top: clamp(56px, 7vw, 88px); padding-top: 22px;
+  border-top: 1px solid var(--line);
+  color: var(--ink); text-decoration: none;
+}
+.section--alt .bridge { border-top-color: #d5d8d6; }
+.bridge-label { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bridge-text { font-family: var(--title); font-size: clamp(17px, 1.6vw, 21px); line-height: 1.5; }
+.bridge-arrow { font-size: 20px; line-height: 1; color: var(--accent); transition: transform 0.25s ease; }
+.bridge:hover { color: var(--accent); }
+.bridge:hover .bridge-arrow { transform: translateY(4px); }
+@media (max-width: 860px) {
+  .bridge { grid-template-columns: 1fr auto; }
+  .bridge-label { grid-column: 1 / -1; }
+}
+
+/* ---------- 큰 그림과 채우는 방법 ---------- */
+.bigpic { margin-top: clamp(48px, 6vw, 72px); }
+.bigpic-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 20px; }
+.bigpic-label {
+  flex: 0 0 auto; padding: 4px 13px; border: 1px solid var(--accent); border-radius: 999px;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.02em; color: var(--accent);
+}
+.bigpic-head p { font-family: var(--title); font-size: clamp(19px, 1.9vw, 24px); line-height: 1.5; }
+.bigpic-goals { display: flex; flex-wrap: wrap; gap: 0 32px; margin-top: 24px; border-top: 2px solid var(--rule); }
+.bigpic-goals li { flex: 1 1 260px; padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.bigpic-goals strong { display: block; font-family: var(--title); font-weight: 400; font-size: 19px; line-height: 1.45; }
+.bigpic-goals span { display: block; margin-top: 6px; font-size: 14px; color: var(--muted); }
+.bigpic-head.is-how { margin-top: clamp(40px, 5vw, 56px); }
+.bigpic + .stage-strip { margin-top: 24px; }
 
 /* ---------- 자동화 일과표 ---------- */
 .schedule { margin-top: 64px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: clamp(22px, 3vw, 40px); }
@@ -479,6 +513,11 @@ ol, ul { padding: 0; list-style: none; }
   margin-top: 28px; font-family: var(--title); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.4;
   color: var(--accent); overflow-wrap: anywhere; user-select: all;
 }
+.contact-ways { display: flex; flex-wrap: wrap; gap: 24px 64px; margin-top: 36px; }
+.contact-way > span { display: block; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--muted); }
+.contact .contact-way .mail-addr { display: block; margin-top: 6px; text-decoration: none; }
+.contact a.mail-addr { user-select: auto; font-variant-numeric: tabular-nums; }
+.contact a.mail-addr:hover { color: var(--accent-hover); }
 .foot {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
   margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line);
