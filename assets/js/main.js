@@ -225,7 +225,7 @@
     ['words', '.chapter-title, .section-title'],
     ['pop', '.insight, .case-card, .rule, .flow-step, .flow-hub, .principle, .fact, .file, .point, .shot, .snap, .chart-card, .schedule, .jobs-panel'],
     ['left', '.career-row, .work-row, .step, .checks li, .tools > div, .grown-item'],
-    ['up', '.eyebrow, .section-head > p, .sub-title, .lede, .evo-step, .closing, .contact h2, .contact p, .status, .fine, .split .big, .split p, .menu-list li, .tag-list li, .next-case']
+    ['up', '.eyebrow, .section-head > p, .sub-title, .lede, .evo-step, .closing, .contact h2, .contact p, .status, .fine, .split .big, .split p, .menu-list li, .tag-list li, .next-case, .bridge, .bigpic-head, .bigpic-goals li, .contact-way']
   ];
 
   var revealer = new IntersectionObserver(function (entries) {
