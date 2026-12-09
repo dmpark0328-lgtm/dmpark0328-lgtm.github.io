@@ -9,7 +9,7 @@
 | 경로 | 내용 |
 |---|---|
 | `index.html` | 홈 (브랜딩, 원일홀딩스, 병원 마케팅 채널, ERP, AI 자동화, 이전 경력, 성장 과정, 연락처) |
-| `cases/portal.html` | CASE 01 ERP 시스템 구축 (지점 마케팅 포털) |
+| `cases/portal.html` | CASE 01 통합 관리 시스템(ERP) 구축 (지점 마케팅 포털) |
 | `cases/column-pipeline.html` | CASE 02 지점 칼럼 무인 파이프라인 |
 | `cases/dashboard.html` | CASE 03 자동화 현황판 |
 | `cases/keyword-monitoring.html` | CASE 04 키워드 모니터링 서버 |
